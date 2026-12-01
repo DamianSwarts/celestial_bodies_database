@@ -34,14 +34,21 @@ Stores information about asteroid belts associated with galaxies.
 Galaxy → Star → Planet → Moon
 
 One galaxy can contain many stars.
+
 One star can contain many planets.
+
 One planet can contain many moons.
-Technologies Used
+
+## Technologies Used
 PostgreSQL
+
 SQL
+
 Git
+
 GitHub
-Database Dump
+
+## Database Dump
 The complete database schema and data are included in:
 
 universe.sql
