@@ -4,7 +4,7 @@ A PostgreSQL database that models a universe containing galaxies, stars, planets
 ## Project Overview
 This project was created as part of a database design exercise using PostgreSQL. The database demonstrates the use of:
 
-## Primary keys
+Primary keys
 Foreign keys
 One-to-many relationships
 Data types such as INT, NUMERIC, VARCHAR, TEXT, and BOOLEAN
