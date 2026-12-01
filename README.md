@@ -9,10 +9,13 @@ Primary keys
 Foreign keys
 
 One-to-many relationships
+
 Data types such as INT, NUMERIC, VARCHAR, TEXT, and BOOLEAN
+
 UNIQUE and NOT NULL constraints
-Database Structure
-Galaxy
+
+## Database Structure
+### Galaxy
 Stores information about galaxies.
 
 ### Star
